@@ -13,7 +13,7 @@
 | Gonzalez Lionel| 22403 | Main.c - ejecutar el programa - creacion del video|
 
 **Comisión:** [D] · **Repositorio:** [https://github.com/agostinaMagali/tfi-artemis-c/tree/main]
-**VIDEO (EXPLICACION Y MUESTRA DE FUNCIONAMIENTO):** (https://drive.google.com/file/d/1eV7DurUNYg84uxWu60JdiuZ-PWefF9S5/view?usp=sharing)]
+**VIDEO (EXPLICACION Y MUESTRA DE FUNCIONAMIENTO):** https://drive.google.com/file/d/1eV7DurUNYg84uxWu60JdiuZ-PWefF9S5/view?usp=sharing]
 ## b) Escenario Artemis asignado y reglas del juego
 
 **Situación:** estando en órbita baja (LEO), la etapa ICPS ejecuta la Inyección Translunar (TLI) y la nave Orion
@@ -62,7 +62,7 @@ líneas largas y fin de entrada) y mensajes de error uniformes.
 
 | Qué cambiar | Dónde |
 |-------------|-------|
-| Logo de la pantalla de inicio (7 diseños pedidos a claude, o 0 = al azar) | `artemis.h` → `#define LOGO_ELEGIDO` |
+| Logo de la pantalla de inicio (7 diseños pedidos a claude(elegimos el que mas nos gusto), o 0 = al azar) | `artemis.h` → `#define LOGO_ELEGIDO` |
 | Nombres de los integrantes en "Créditos" | `artemis.c` → `mostrar_creditos()` |
 | Valores por defecto del enunciado | `artemis.h` → `DEF_MASA`, `DEF_V_TLI`, `DEF_ALTURA`, `DEF_DIST_TL` |
 | Rangos permitidos al ingresar datos | `artemis.h` → `MIN_*` / `MAX_*` (y los textos de las preguntas en `main.c`) |
@@ -80,8 +80,6 @@ Con `make`: `make` compila, `make run` compila y ejecuta, `make clean` limpia.
 Si los acentos se ven mal en Windows, ejecutar `chcp 65001`.
 
 ## e) Registro de uso de Inteligencia Artificial
-
-> **Completar y ajustar por el equipo.** Este registro debe reflejar lo que el grupo realmente hizo.
 
 | Herramienta | Tarea | Prompt / consulta (resumen) | Cómo se validó / adaptó |
 |-------------|-------|------------------------------|--------------------------|
